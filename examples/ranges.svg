@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="976" height="639" viewBox="0 0 976 639">
+<title>2023 C. Report volumes for March 1 as given by twelve Outstanding papers</title>
+<desc>Fourteen ranges. Two pairs of intervals from the same teams are linked. Labels and meanings differ across teams.</desc>
+<rect width="100%" height="100%" fill="#fffdf8"/>
+<g font-family="Arial, sans-serif" fill="#152f3c">
+<text x="26" y="36" font-weight="bold" font-size="24">How many reports on March 1?</text>
+<text x="26" y="62" font-size="15">2023 C  /  Twelve Outstanding submissions. These ranges answer different statistical questions.</text>
+<text x="26" y="98" font-weight="bold" font-size="13">TEAM</text>
+<text x="112" y="98" font-weight="bold" font-size="13">PDF</text>
+<text x="158" y="98" font-weight="bold" font-size="13">PASSAGE</text>
+<text x="864" y="98" font-weight="bold" font-size="13">LEVEL</text>
+<text x="260.0" y="98" font-size="14" text-anchor="middle">0</text>
+<path d="M260.0 106 V560" stroke="#d3d6d4"/>
+<text x="389.55555555555554" y="98" font-size="14" text-anchor="middle">10,000</text>
+<path d="M389.55555555555554 106 V560" stroke="#d3d6d4"/>
+<text x="519.1111111111111" y="98" font-size="14" text-anchor="middle">20,000</text>
+<path d="M519.1111111111111 106 V560" stroke="#d3d6d4"/>
+<text x="648.6666666666667" y="98" font-size="14" text-anchor="middle">30,000</text>
+<path d="M648.6666666666667 106 V560" stroke="#d3d6d4"/>
+<text x="778.2222222222222" y="98" font-size="14" text-anchor="middle">40,000</text>
+<path d="M778.2222222222222 106 V560" stroke="#d3d6d4"/>
+<text x="26" y="129" font-size="16" font-weight="bold">2311717</text>
+<text x="120" y="129" text-anchor="middle" font-size="15">11</text>
+<text x="158" y="129" font-size="15" fill="#006863">analysis</text>
+<path d="M359.1618222222222 124 H521.1062666666667" stroke="#006863" stroke-width="4"/>
+<text x="868" y="129" font-size="15">75%</text>
+<circle cx="359.1618222222222" cy="124" r="4.8" fill="#006863"/>
+<circle cx="521.1062666666667" cy="124" r="4.8" fill="#006863"/>
+<text x="26" y="161" font-size="16" font-weight="bold">2310767</text>
+<text x="120" y="161" text-anchor="middle" font-size="15">8</text>
+<text x="158" y="161" font-size="15" fill="#006863">analysis</text>
+<path d="M384.55471111111115 156 H818.5010444444445" stroke="#006863" stroke-width="4"/>
+<text x="868" y="161" font-size="15">—</text>
+<circle cx="384.55471111111115" cy="156" r="4.8" fill="#006863"/>
+<circle cx="818.5010444444445" cy="156" r="4.8" fill="#006863"/>
+<text x="26" y="193" font-size="16" font-weight="bold">2307946</text>
+<text x="120" y="193" text-anchor="middle" font-size="15">1</text>
+<text x="158" y="193" font-size="15" fill="#006863">summary</text>
+<path d="M391.35935755555556 188 H659.1356624444444" stroke="#006863" stroke-width="4"/>
+<text x="868" y="193" font-size="15">80%</text>
+<circle cx="391.35935755555556" cy="188" r="4.8" fill="#006863"/>
+<circle cx="659.1356624444444" cy="188" r="4.8" fill="#006863"/>
+<text x="26" y="225" font-size="16" font-weight="bold">2314151</text>
+<text x="120" y="225" text-anchor="middle" font-size="15">10</text>
+<text x="158" y="225" font-size="15" fill="#006863">analysis</text>
+<path d="M394.1547777777778 220 H502.81302222222223" stroke="#006863" stroke-width="4"/>
+<text x="868" y="225" font-size="15">—</text>
+<circle cx="394.1547777777778" cy="220" r="4.8" fill="#006863"/>
+<circle cx="502.81302222222223" cy="220" r="4.8" fill="#006863"/>
+<text x="26" y="257" font-size="16" font-weight="bold">2318982</text>
+<text x="120" y="257" text-anchor="middle" font-size="15">10</text>
+<text x="158" y="257" font-size="15" fill="#006863">analysis</text>
+<path d="M396.25357777777776 252 H609.8906888888889" stroke="#006863" stroke-width="4"/>
+<text x="868" y="257" font-size="15">90%</text>
+<circle cx="396.25357777777776" cy="252" r="4.8" fill="#006863"/>
+<circle cx="609.8906888888889" cy="252" r="4.8" fill="#006863"/>
+<text x="26" y="289" font-size="16" font-weight="bold">2307166</text>
+<text x="120" y="289" text-anchor="middle" font-size="15">14</text>
+<text x="158" y="289" font-size="15" fill="#006863">analysis</text>
+<path d="M404.75294044444445 284 H481.1403211111111" stroke="#006863" stroke-width="4"/>
+<text x="868" y="289" font-size="15">95%</text>
+<circle cx="404.75294044444445" cy="284" r="4.8" fill="#006863"/>
+<circle cx="481.1403211111111" cy="284" r="4.8" fill="#006863"/>
+<text x="26" y="321" font-size="16" font-weight="bold">2301192</text>
+<text x="120" y="321" text-anchor="middle" font-size="15">9</text>
+<text x="158" y="321" font-size="15" fill="#006863">analysis</text>
+<path d="M430.68944444444446 316 H468.9472" stroke="#006863" stroke-width="4"/>
+<text x="868" y="321" font-size="15">95%</text>
+<circle cx="430.68944444444446" cy="316" r="4.8" fill="#006863"/>
+<circle cx="468.9472" cy="316" r="4.8" fill="#006863"/>
+<path d="M92 319 v29 h11" stroke="#a14216" fill="none" stroke-width="1.7"/>
+<text x="120" y="353" text-anchor="middle" font-size="15">24</text>
+<text x="158" y="353" font-size="15" fill="#a14216">letter</text>
+<path d="M395.4114666666667 348 H537.948488888889" stroke="#a14216" stroke-width="4"/>
+<text x="868" y="353" font-size="15">95%</text>
+<circle cx="395.4114666666667" cy="348" r="4.8" fill="#a14216"/>
+<circle cx="537.948488888889" cy="348" r="4.8" fill="#a14216"/>
+<text x="26" y="385" font-size="16" font-weight="bold">2318036</text>
+<text x="120" y="385" text-anchor="middle" font-size="15">11</text>
+<text x="158" y="385" font-size="15" fill="#006863">analysis</text>
+<path d="M490.09066666666666 380 H531.7557333333334" stroke="#006863" stroke-width="4"/>
+<text x="868" y="385" font-size="15">—</text>
+<circle cx="490.09066666666666" cy="380" r="4.8" fill="#006863"/>
+<circle cx="531.7557333333334" cy="380" r="4.8" fill="#006863"/>
+<path d="M92 383 v29 h11" stroke="#a14216" fill="none" stroke-width="1.7"/>
+<text x="120" y="417" text-anchor="middle" font-size="15">20</text>
+<text x="158" y="417" font-size="15" fill="#a14216">conditional</text>
+<path d="M455.77139999999997 412 H497.43646666666666" stroke="#a14216" stroke-width="4"/>
+<text x="868" y="417" font-size="15">—</text>
+<circle cx="455.77139999999997" cy="412" r="4.8" fill="#a14216"/>
+<circle cx="497.43646666666666" cy="412" r="4.8" fill="#a14216"/>
+<text x="26" y="449" font-size="16" font-weight="bold">2309397</text>
+<text x="120" y="449" text-anchor="middle" font-size="15">10</text>
+<text x="158" y="449" font-size="15" fill="#006863">analysis</text>
+<path d="M512.6947426666667 444 H524.0764573333333" stroke="#006863" stroke-width="4"/>
+<text x="868" y="449" font-size="15">95%</text>
+<circle cx="512.6947426666667" cy="444" r="4.8" fill="#006863"/>
+<circle cx="524.0764573333333" cy="444" r="4.8" fill="#006863"/>
+<text x="26" y="481" font-size="16" font-weight="bold">2300348</text>
+<text x="120" y="481" text-anchor="middle" font-size="15">9</text>
+<text x="158" y="481" font-size="15" fill="#006863">display</text>
+<path d="M518.5470834559801 476 H529.18451654402" stroke="#006863" stroke-width="4"/>
+<text x="868" y="481" font-size="15">—</text>
+<circle cx="518.5470834559801" cy="476" r="4.8" fill="#006863"/>
+<circle cx="529.18451654402" cy="476" r="4.8" fill="#006863"/>
+<text x="26" y="513" font-size="16" font-weight="bold">2322645</text>
+<text x="120" y="513" text-anchor="middle" font-size="15">16</text>
+<text x="158" y="513" font-size="15" fill="#006863">conditional</text>
+<path d="M522.1945333333333 508 H621.1490666666666" stroke="#006863" stroke-width="4"/>
+<text x="868" y="513" font-size="15">95%</text>
+<circle cx="522.1945333333333" cy="508" r="4.8" fill="#006863"/>
+<circle cx="621.1490666666666" cy="508" r="4.8" fill="#006863"/>
+<text x="26" y="545" font-size="16" font-weight="bold">2311035</text>
+<text x="120" y="545" text-anchor="middle" font-size="15">10</text>
+<text x="158" y="545" font-size="15" fill="#006863">analysis</text>
+<path d="M528.772328 540 H556.8731871111112" stroke="#006863" stroke-width="4"/>
+<text x="868" y="545" font-size="15">95%</text>
+<circle cx="528.772328" cy="540" r="4.8" fill="#006863"/>
+<circle cx="556.8731871111112" cy="540" r="4.8" fill="#006863"/>
+<path d="M26 565 H940" stroke="#bfc5c2"/>
+<text x="26" y="590" font-size="15">Bent connectors mark a second passage for the same team. A dash indicates no level assigned here.</text>
+<text x="26" y="614" font-size="15">2307946 uses March 1 in the opening and March 31 in the body. See intervals.csv for exact endpoints.</text>
+</g></svg>

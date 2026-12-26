@@ -1,0 +1,11 @@
+source	pages	speaker	role	scope	polarity	theme	paraphrase	linked_paper
+judge/2022C	2	David H. Olwell	judge	2022C	positive	process	Two experienced readers assess each paper in triage. Most begin with abstract and memo before the body. The discussion later uses a marketing title even though the actual prompt names the trader.	-
+judge/2022C	2–3	David H. Olwell	judge	2022C	negative	scope	He reports a low usual ceiling for omissions. Evidence of best performance was the most frequent missing element. Optimizing parameters inside one model does not select among models.	-
+judge/2022C	2	David H. Olwell	judge	2022C	positive	objective	Judges accepted an objective that included risk, illustrated by this team's choice.	2022C-2200688
+judge/2022C	3	David H. Olwell	judge	2022C	positive	warrant	Restricting the claim to the winner of a comparative panel was one response to the demand for evidence of best performance. Table 1 reproduces the comparison.	2022C-2218931
+judge/2022C	3–4	David H. Olwell	judge	2022C	positive	uncertainty	He explicitly names the inclusion of forecast bounds as a factor in the Outstanding designation. Few teams carried uncertainty into actions and results.	2022C-2200688
+judge/2022C	4	David H. Olwell	judge	2022C	negative	warrant	Trading frequently could depress results through costs. Strong work made the transaction count and total commission visible.	-
+judge/2022C	4	David H. Olwell	judge	2022C	mixed	method	The commentary describes a discrete search over holding periods as a response to trading frequency.	2022C-2229059
+judge/2022C	4–5	David H. Olwell	judge	2022C	positive	validation	Perfect foresight supplies a ceiling check conditional on assumptions. Figure 2 shows this team's example. The commentary supplies a vertical multiplier.	2022C-2200401
+judge/2022C	5–6	David H. Olwell	judge	2022C	positive	visuals	The joint strategy and value figure is held up as an effective graphical summary.	2022C-2229059
+judge/2022C	5–6	David H. Olwell	judge	2022C	positive	summary	The best recommendations could stand alone and gave explicit model results. He highlights plausibility, coverage and careful treatment of weaknesses, and urges attention to multiple sources of uncertainty.	-

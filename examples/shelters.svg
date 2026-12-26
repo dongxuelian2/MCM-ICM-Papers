@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="890" height="390" viewBox="0 0 890 390">
+<title>One field changes all 25 shelter choices</title>
+<desc>At larger Stop_Rider, median traffic falls. Selecting on boarding counts instead of the rank-like field leads to entirely different stops.</desc>
+<rect width="890" height="390" fill="#fbfaf6"/>
+<g font-family="Arial,sans-serif" fill="#192d3c">
+<text x="25" y="38" font-size="23" font-weight="bold">Which stops would get a shelter?</text>
+<text x="25" y="69" font-size="15">Median traffic by tenth of Stop_Rider</text>
+<text x="468" y="69" font-size="15">Recorded boardings at 25 selected stops</text>
+<rect x="43" y="130.0" width="24" height="155.0" fill="#255e78"/>
+<text x="55" y="121.0" font-size="12" text-anchor="middle">449</text>
+<rect x="80" y="204.22048997772828" width="24" height="80.77951002227172" fill="#255e78"/>
+<text x="92" y="195.22048997772828" font-size="12" text-anchor="middle">234</text>
+<rect x="117" y="233.9086859688196" width="24" height="51.09131403118039" fill="#255e78"/>
+<text x="129" y="224.9086859688196" font-size="12" text-anchor="middle">148</text>
+<rect x="154" y="248.4075723830735" width="24" height="36.5924276169265" fill="#255e78"/>
+<text x="166" y="239.4075723830735" font-size="12" text-anchor="middle">106</text>
+<rect x="191" y="258.93652561247217" width="24" height="26.063474387527833" fill="#255e78"/>
+<text x="203" y="249.93652561247217" font-size="12" text-anchor="middle">75.5</text>
+<rect x="228" y="265.66815144766144" width="24" height="19.331848552338556" fill="#255e78"/>
+<text x="240" y="256.66815144766144" font-size="12" text-anchor="middle">56</text>
+<rect x="265" y="271.5367483296214" width="24" height="13.463251670378611" fill="#255e78"/>
+<text x="277" y="262.5367483296214" font-size="12" text-anchor="middle">39</text>
+<rect x="302" y="276.0244988864143" width="24" height="8.975501113585722" fill="#255e78"/>
+<text x="314" y="267.0244988864143" font-size="12" text-anchor="middle">26</text>
+<rect x="339" y="279.8218262806236" width="24" height="5.178173719376389" fill="#255e78"/>
+<text x="351" y="270.8218262806236" font-size="12" text-anchor="middle">15</text>
+<rect x="376" y="282.92873051224944" width="24" height="2.0712694877505555" fill="#255e78"/>
+<text x="388" y="273.92873051224944" font-size="12" text-anchor="middle">6</text>
+<path d="M32 285H415" stroke="#a5a6a0" fill="none"/>
+<text x="39" y="309" font-size="14">Smallest values</text>
+<text x="414" y="309" font-size="14" text-anchor="end">Largest values</text>
+<text x="470" y="115" font-size="15" font-weight="bold">Stop_Rider</text>
+<path d="M470 135h280" stroke="#e1e3dd" stroke-width="11"/>
+<path d="M470 135h0.00" stroke="#973e18" stroke-width="11"/>
+<circle cx="470.00" cy="135" r="6" fill="#973e18"/>
+<text x="824" y="141" fill="#973e18" text-anchor="end" font-size="16" font-weight="bold">0</text>
+<text x="470" y="185" font-size="15" font-weight="bold">Rider_Tota</text>
+<path d="M470 205h280" stroke="#e1e3dd" stroke-width="11"/>
+<path d="M470 205h266.96" stroke="#03665e" stroke-width="11"/>
+<circle cx="736.96" cy="205" r="6" fill="#03665e"/>
+<text x="824" y="211" fill="#03665e" text-anchor="end" font-size="16" font-weight="bold">17,768</text>
+<text x="470" y="255" font-size="15" font-weight="bold">Rider_On</text>
+<path d="M470 275h280" stroke="#e1e3dd" stroke-width="11"/>
+<path d="M470 275h280.00" stroke="#03665e" stroke-width="11"/>
+<circle cx="750.00" cy="275" r="6" fill="#03665e"/>
+<text x="824" y="281" fill="#03665e" text-anchor="end" font-size="16" font-weight="bold">18,636</text>
+<text x="469" y="309" font-size="14">Same rule, different input column</text>
+<path d="M25 332H865" stroke="#c1c5c3"/>
+<text x="25" y="362" font-size="14">2025 D · 2,654 records. Ranking among 2,295 unsheltered stops using 2507692, eq. 12. No trimming or clustering.</text></g></svg>

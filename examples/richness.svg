@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 406" width="840" height="406">
+<title>Two ways to reward stable biomass in 2023 A, 2303950</title>
+<desc>With the printed scores eight is the first improvement. With each community judged on its own standard deviation, two is the first improvement.</desc>
+<rect width="100%" height="100%" fill="#fbfaf6"/>
+<g font-family="Arial, sans-serif" fill="#192d3c">
+<text x="30" y="34" font-size="22" font-weight="bold">Which community first beats a single species?</text>
+<text x="31" y="60" font-size="15">Closeness to high mass and low variability, on a 0–1 scale</text>
+<path d="M70 293.5 H673" stroke="#dadbd6"/>
+<text x="55" y="298.5" font-size="14" text-anchor="end">0.2</text>
+<path d="M70 246.5 H673" stroke="#dadbd6"/>
+<text x="55" y="251.5" font-size="14" text-anchor="end">0.3</text>
+<path d="M70 199.5 H673" stroke="#dadbd6"/>
+<text x="55" y="204.5" font-size="14" text-anchor="end">0.4</text>
+<path d="M70 152.5 H673" stroke="#dadbd6"/>
+<text x="55" y="157.5" font-size="14" text-anchor="end">0.5</text>
+<path d="M70 105.50000000000003 H673" stroke="#dadbd6"/>
+<text x="55" y="110.50000000000003" font-size="14" text-anchor="end">0.6</text>
+<text x="70" y="338" font-size="14" text-anchor="middle">1</text>
+<text x="137" y="338" font-size="14" text-anchor="middle">2</text>
+<text x="204" y="338" font-size="14" text-anchor="middle">3</text>
+<text x="271" y="338" font-size="14" text-anchor="middle">4</text>
+<text x="338" y="338" font-size="14" text-anchor="middle">5</text>
+<text x="405" y="338" font-size="14" text-anchor="middle">6</text>
+<text x="472" y="338" font-size="14" text-anchor="middle">7</text>
+<text x="539" y="338" font-size="14" text-anchor="middle">8</text>
+<text x="606" y="338" font-size="14" text-anchor="middle">9</text>
+<text x="673" y="338" font-size="14" text-anchor="middle">10</text>
+<text x="371" y="360" text-anchor="middle" font-size="15">Number of species</text>
+<path d="M70 206.362 H673" stroke="#514e40" stroke-dasharray="6 6"/>
+<polyline points="70,206.31 137,148.41 204,139.23 271,90.18 338,91.05 405,96.95 472,97.21 539,97.09 606,94.10 673,98.69" fill="none" stroke="#04695d" stroke-width="2.7"/>
+<circle cx="70" cy="206.30693720003546" r="4" fill="#04695d"/>
+<circle cx="137" cy="148.41308388543217" r="4" fill="#04695d"/>
+<circle cx="204" cy="139.23494322740987" r="4" fill="#04695d"/>
+<circle cx="271" cy="90.17890046481457" r="4" fill="#04695d"/>
+<circle cx="338" cy="91.04797483233014" r="4" fill="#04695d"/>
+<circle cx="405" cy="96.94591745315932" r="4" fill="#04695d"/>
+<circle cx="472" cy="97.21003044520756" r="4" fill="#04695d"/>
+<circle cx="539" cy="97.08664060801175" r="4" fill="#04695d"/>
+<circle cx="606" cy="94.09572978144581" r="4" fill="#04695d"/>
+<circle cx="673" cy="98.69306279996454" r="4" fill="#04695d"/>
+<text x="690" y="94.69306279996454" fill="#04695d" font-weight="bold" font-size="16">Own SD</text>
+<circle cx="137" cy="148.41308388543217" r="9" fill="none" stroke="#04695d" stroke-width="2"/>
+<text x="135" y="130.41308388543217" fill="#04695d" text-anchor="middle" font-weight="bold" font-size="16">First at 2</text>
+<polyline points="70,206.36 137,237.48 204,259.75 271,276.81 338,285.79 405,289.83 472,274.89 539,204.67 606,177.69 673,98.69" fill="none" stroke="#913b15" stroke-width="2.7"/>
+<circle cx="70" cy="206.362" r="4" fill="#913b15"/>
+<circle cx="137" cy="237.476" r="4" fill="#913b15"/>
+<circle cx="204" cy="259.754" r="4" fill="#913b15"/>
+<circle cx="271" cy="276.815" r="4" fill="#913b15"/>
+<circle cx="338" cy="285.792" r="4" fill="#913b15"/>
+<circle cx="405" cy="289.834" r="4" fill="#913b15"/>
+<circle cx="472" cy="274.888" r="4" fill="#913b15"/>
+<circle cx="539" cy="204.67" r="4" fill="#913b15"/>
+<circle cx="606" cy="177.692" r="4" fill="#913b15"/>
+<circle cx="673" cy="98.685" r="4" fill="#913b15"/>
+<text x="690" y="117.685" fill="#913b15" font-weight="bold" font-size="16">Printed</text>
+<circle cx="539" cy="204.67" r="9" fill="none" stroke="#913b15" stroke-width="2"/>
+<text x="537" y="186.67" fill="#913b15" text-anchor="middle" font-weight="bold" font-size="16">First at 8</text>
+<text x="30" y="390" font-size="14">2303950, Figure 7 and our recalculation. Both endpoints coincide to plotting precision.</text></g></svg>

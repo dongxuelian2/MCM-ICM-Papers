@@ -1,0 +1,13 @@
+id,pages,check,value,unit
+2022A-2209466,"19,22,23",Minimum at 40 km minus predicted finish,166,s
+2022A-2209466,"19,22,23",Minimum at 40 km minus finish plus tolerance,106,s
+2022A-2209812,1,Male clock minus seconds,2447.91,s
+2022A-2209812,1,Female clock minus seconds,0.0,s
+2022A-2212245,"1,18,19",Persistent -30%,97.87,s
+2022A-2212245,"1,18,19",Persistent -30%,7.7625,percent
+2022A-2212245,"1,18,19",Mixed +/-30%,39.24,s
+2022A-2212245,"1,18,19",Mixed +/-30%,3.1123,percent
+2021C-2109298,17,All-negative raw accuracy,94.8767,percent
+2021C-2109298,"1,17",Rows matching both summary statistics,0,rows
+2021C-2109298,1,Train/test calendar overlap as printed,1,days
+2021C-2109298,17,Train/test calendar overlap as printed,240,days

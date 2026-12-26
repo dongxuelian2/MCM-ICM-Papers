@@ -1,0 +1,7 @@
+purchase_fee,include_gold,same_day_switch,cash_usd,marked_usd
+on notional,False,False,24293458583.62,24293458583.62
+on notional,True,False,29177460351.65,29177460351.65
+on notional,True,True,33702169703.18,33702169703.18
+on gross,False,False,23121314622.13,23121314622.13
+on gross,True,False,27791902145.9,27791902145.9
+on gross,True,True,32058188291.24,32058188291.24

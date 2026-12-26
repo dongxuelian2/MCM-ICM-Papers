@@ -1,0 +1,2 @@
+id	lead	story	check	risk	scores	pages	reading	evidence	challenge
+2005A-31	scene	boundary	bound	calibration	121	1,11,14,15	The opening describes a normally calm river. The Capitol question is then recast as an inequality that can be checked against a modeled hydrograph.	The energy argument on p.14 leads to a threshold on p.15. The discussion distinguishes the limitations of the modeled channel geometry from the numerical approximation.	Present the margin to the threshold and its sensitivity to the elevation data together. State which claim survives the coarser approximation.

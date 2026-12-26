@@ -1,0 +1,9 @@
+id,page,quantity,reconstructed,printed,rel_tol,consistent
+2006A-783,7,peak in cm/h,1.0,10,0.001,0
+2006A-783,10,"allowed minutes, correct units",45.0,45,0,1
+2011A-11199,11,"semicircle length given stated radius, m",56.548668,28.274,0.001,0
+2011C-8882,19,"2055 gap from two curves, L (approx.)",2500000000000.0,2500000000.0,0.1,0
+2011C-11422,18,total at seed .10 and alpha 200000,1280326000000.0,128032000000.0,0.0001,0
+2011C-11422,19,total at seed .10 and alpha 500000,1280326000000.0,1280320000000.0,0.0001,1
+2013B-22362,26,"desalination subtotal, 100 million yuan",81.5,54.3,0.001,0
+2013B-22362,26,"four zones total, 100 million yuan",1681.7,1520.1,0.001,0

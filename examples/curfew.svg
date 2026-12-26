@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 930" width="720" height="930">
+  <title>Westminster after eleven. A proposed lighting trial for property managers.</title>
+  <desc>Turn off nonessential exterior lights from eleven at night until seven in the morning. Review entrance and access lighting separately. Proposed five minute sensor timeout. Log access issues as well as electricity saved.</desc>
+  <rect width="720" height="930" fill="#fffaf0"/>
+  <rect width="720" height="386" fill="#0b2736"/>
+  <g fill="#f3c550">
+    <circle cx="610" cy="125" r="63"/>
+    <circle cx="637" cy="101" r="54" fill="#0b2736"/>
+    <path d="M522 40l2 9 9 2-9 2-2 9-2-9-9-2 9-2zM657 198l2 8 8 2-8 2-2 8-2-8-8-2 8-2z"/>
+    <circle cx="480" cy="192" r="3"/><circle cx="550" cy="95" r="2"/>
+    <circle cx="608" cy="38" r="2"/><circle cx="412" cy="69" r="2"/>
+    <circle cx="520" cy="145" r="2"/>
+  </g>
+  <g font-family="Arial, sans-serif">
+    <text x="43" y="49" fill="#a3dbca" font-size="16" font-weight="bold" letter-spacing="1.6">LIGHTING TRIAL  /  PROPOSAL</text>
+    <g font-family="Georgia, serif" font-size="64" fill="#fffaf0">
+      <text x="40" y="126">Westminster</text>
+      <text x="40" y="194">after eleven</text>
+    </g>
+    <text x="44" y="248" fill="#fffaf0" font-size="22">Manage a building? Set a timer for exterior lighting.</text>
+    <g fill="#fffaf0" font-size="17">
+      <text x="45" y="290">7 am</text><text x="465" y="290" text-anchor="middle">11 pm</text>
+      <text x="675" y="290" text-anchor="end">7 am</text>
+    </g>
+    <rect x="45" y="303" width="420" height="45" fill="#a3dbca"/>
+    <rect x="465" y="303" width="210" height="45" fill="#f3c550"/>
+    <g fill="#0b2736" font-weight="bold" font-size="17" text-anchor="middle">
+      <text x="255" y="332" text-anchor="middle">Light only as needed</text>
+      <text x="570" y="332" text-anchor="middle">Curfew · 8 hours</text>
+    </g>
+    <g fill="#0b2736">
+      <text x="44" y="445" font-size="30" font-weight="bold">Switch off nonessential lights</text>
+      <text x="44" y="481" font-size="21">From 11 pm to 7 am, leave decorative lighting off.</text>
+      <text x="44" y="512" font-size="21">Check signs and façades on your last walk around.</text>
+      <path d="M44 552H676" stroke="#90aaa4" stroke-width="1.5"/>
+      <text x="44" y="605" font-size="30" font-weight="bold">Keep access in view</text>
+      <text x="44" y="643" font-size="21">Review entrances, exits, parking and driveways</text>
+      <text x="44" y="674" font-size="21">separately. Keep required lighting in service.</text>
+      <text x="44" y="705" font-size="21">Where suitable, try a five-minute motion timer.</text>
+    </g>
+    <rect x="44" y="752" width="632" height="104" rx="5" fill="#d8ece2"/>
+    <text x="65" y="790" fill="#0b443b" font-weight="bold" font-size="22">Would the trial work on this block?</text>
+    <text x="65" y="826" fill="#0b443b" font-size="19">Compare electricity use and log any access problems.</text>
+    <text x="44" y="897" fill="#425d66" font-size="15">Contest exercise  /  Adapted policy idea from 2023 E, team 2301428</text>
+  </g>
+</svg>
