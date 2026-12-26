@@ -1,0 +1,15 @@
+id,pages,version,level,lower,upper,observation
+2023C-2300348,9,display,,19956.4644177,20777.5355823,Computed from 20367 plus or minus 2.01569 percent. Text uses another rate.
+2023C-2301192,9,analysis,95,13175,16128,Point estimate 14534.
+2023C-2301192,24,letter,95,10452,21454,Same target and stated level as page 9.
+2023C-2307166,14,analysis,95,11173.04,17069.15,Percentiles of 1000 refits.
+2023C-2307946,1,summary,80,10139.23,30808.07,Page 10 says March 31 for this pair. Summary and letter say March 1.
+2023C-2309397,10,analysis,95,19504.74,20383.26,Page 9 resamples forecasts for 60 periods.
+2023C-2310767,8,analysis,,9614,43109,Point estimate 22577. Level unclear here.
+2023C-2311035,10,analysis,95,20745.72,22914.74,150 training runs. Recheck the upper endpoint.
+2023C-2311717,11,analysis,75,7654,20154,The letter uses this pair. Page 11 also offers an 85 percent pair.
+2023C-2314151,10,analysis,,10355,18742,Rounded from Table 6. Fitted after May 5.
+2023C-2318036,11,analysis,,17760,20976,Plus or minus MAPE. Also used on page 24.
+2023C-2318036,20,conditional,,15111,18327,After the difficulty adjustment to the first estimate.
+2023C-2318982,10,analysis,90,10517,27007,The editor gets these endpoints on page 24.
+2023C-2322645,16,conditional,95,20238,27876,Posterior predictive distribution for the named word.

@@ -1,0 +1,15 @@
+id,pages,line,reconstructed,printed,computed_minus_printed
+2021B-2102199,23,Plain total,1130000,1130000,0
+2021B-2102199,23,Mountains minus normal (unallocated difference),820000,,
+2021B-2102199,23,Metropolis minus normal (unallocated difference),560000,,
+2021B-2104673,23,If every priced row is additional,156000,,
+2021B-2105363,23,Observation units,2078000,2077200,800
+2021B-2105363,23,Radio units,323031.712,323030,1.712
+2021B-2105363,23,Sum of displayed extensions,2400230,2401030,-800
+2021B-2105363,23,Sum using displayed unit prices,2401031.712,2401030,1.712
+2021B-2116496,25,Equipment including maintenance,1849200,1849200,0
+2021B-2116496,25,Request explicitly approximate,2499200,2500000,-800
+2021B-2127300,"1,18,24",Initial,540000,540000,0
+2021B-2127300,"1,18",Radio increment,30000,30000,0
+2021B-2127300,"1,18",Observation increment,180000,18000,162000
+2021B-2127300,"1,18",Overall increment,210000,210000,0

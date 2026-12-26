@@ -1,0 +1,13 @@
+id,pages,test,value,unit
+2022E-2202838,19,Unallocated if exclusive,0.07,percentage points
+2022E-2202838,19,Largest total rounding error to nearest .01,0.02,points
+2022E-2202838,19,Entries satisfying printed strict upper bound,0,of four
+2022E-2202666,16,Six-term score,4.0677,score
+2022E-2218144,"1,20,21",Final divided by opening baseline,0.004209,ratio
+2022E-2218144,"1,20,21",Final divided by body baseline,42.091146,ratio
+2022E-2218144,21,Ratio of printed Z entries,4.213075,ratio
+2022E-2223269,20,Sum of area entries,9343.32,printed area units
+2022E-2223269,20,Sum of volume entries,2580341.86,cubic meters
+2022E-2223269,20,Volume / area if labels literal,276.169698,meters
+2022E-2223269,20,Volume / area if area in hectares,0.027617,meters
+2022E-2220714,14,Change relative to no cutting in carbon example,15.533981,percent

@@ -1,0 +1,16 @@
+source	pages	speaker	role	scope	polarity	theme	paraphrase	linked_paper
+judge/2009A	3	Kelly Black	judge	2009A	positive	objective	Judges scrutinized how teams defined best and whether the evaluation kept faith with that definition.	-
+judge/2009A	3–4	Kelly Black	judge	2009A	negative	audience	Very few considered exit capacity. An engineer needed guidance across conditions, some sense of the basis and limits of the model, all in the allotted space.	-
+judge/2009A	4–5	Kelly Black	judge	2009A	context	process	In this account at least two readers saw each paper initially, with limited time. Subsequent rounds placed more weight on consistent details, grammar and citations.	-
+judge/2009A	7	Kelly Black	judge	2009A	negative	summary	Elaborate scene setting could crowd out the solution and how it was obtained. A one-page overview needed the problem, specific advice and approach.	-
+judge/2009A	7	Kelly Black	judge	2009A	negative	exposition	A weekend diary with equations detached from sentences would score poorly.	-
+judge/2009A	8	Kelly Black	judge	2009A	positive	robustness	Serious stability checks attracted attention. Even a simple parameter range could work. Scaling to design numerical trials was rare.	-
+judge/2009A	8	Kelly Black	judge	2009A	negative	visuals	A common weakness was to leave the reader alone with the displays. Explain where to look and what to see.	-
+judge/2009A	9–10	Kelly Black	judge	2009A	mixed	warrant	Lists of assumptions often contradicted the analysis. Judges especially valued numerical results checked against a simpler theoretical case.	-
+judge/2009B	1	Marie Vanisko	judge	2009B	negative	summary	Executive summaries frequently stopped at restatement. Readers needed a reason to continue, the method and the answer in accessible terms.	-
+judge/2009B	1	Marie Vanisko	judge	2009B	negative	attribution	Weak or poorly documented sources held some submissions back. Even a borrowed table needed specific credit where it appeared.	-
+judge/2009B	1–2	Marie Vanisko	judge	2009B	positive	scope	For this problem both top designations required covering all five parts. Standouts examined infrastructure and distinguished cordless from corded landlines.	-
+judge/2009B	2	Marie Vanisko	judge	2009B	mixed	mechanism	Adoption analogies earned credit with a rationale and parameter interpretations. Many entries skipped transition costs or substituted discussion for modeling.	-
+judge/2009B	2–3	Marie Vanisko	judge	2009B	mixed	objective	Overlooking voice over IP may have cost a higher award. Presuming free cables was also questionable. AHP helped supply parameters but failed as an optimizer here.	-
+judge/2009B	3	Marie Vanisko	judge	2009B	negative	calibration	Charger usage distributions sometimes lacked backing. Published surveys improved on informal estimates in this case.	-
+judge/2009B	4	Marie Vanisko	judge	2009B	positive	visuals	For the decadal oil forecasts the judge preferred both a lookup table and a plot. Different estimates could be defensible.	-

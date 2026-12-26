@@ -1,0 +1,5 @@
+indicator,high_wins,high_draws,high_losses,high_total,high_win_rate,low_win_rate,pearson,asymptotic_tail,fixed_margin_tail,one_flip_min,one_flip_max
+SI,12,4,10,26,0.46154,0.08333,7.19277,0.02742,0.02683,0.00601,0.09163
+CI,11,4,7,22,0.5,0.125,5.89709,0.05242,0.06852,0.01585,0.16417
+STI,11,6,14,31,0.35484,0.28571,4.55749,0.10241,0.11965,0.02265,0.33921
+PI,12,3,8,23,0.52174,0.06667,9.721,0.00775,0.00598,0.00109,0.0259

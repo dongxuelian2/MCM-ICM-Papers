@@ -1,0 +1,165 @@
+counts_label,key,choice
+Afghanistan,AFG,unique_team
+Albania,ALB,unique_team
+Algeria,ALG,unique_team
+Argentina,ARG,unique_team
+Armenia,ARM,unique_team
+Australasia,ANZ,unique_team
+Australia,AUS,unique_team
+Austria,AUT,unique_team
+Azerbaijan,AZE,unique_team
+Bahamas,BAH,unique_team
+Bahrain,BRN,unique_team
+Barbados,BAR,unique_team
+Belarus,BLR,unique_team
+Belgium,BEL,unique_team
+Bermuda,BER,unique_team
+Bohemia,BOH,unique_team
+Botswana,BOT,unique_team
+Brazil,BRA,unique_team
+British West Indies,WIF,manual
+Bulgaria,BUL,unique_team
+Burkina Faso,BUR,unique_team
+Burundi,BDI,unique_team
+Cabo Verde,CPV,unique_team
+Cameroon,CMR,unique_team
+Canada,CAN,unique_team
+Ceylon,SRI,manual
+Chile,CHI,unique_team
+China,CHN,unique_team
+Chinese Taipei,TPE,unique_team
+Colombia,COL,unique_team
+Costa Rica,CRC,unique_team
+Croatia,CRO,unique_team
+Cuba,CUB,unique_team
+Cyprus,CYP,unique_team
+Czech Republic,CZE,unique_team
+Czechoslovakia,TCH,unique_team
+Denmark,DEN,unique_team
+Djibouti,DJI,unique_team
+Dominica,DMA,unique_team
+Dominican Republic,DOM,unique_team
+East Germany,GDR,unique_team
+Ecuador,ECU,unique_team
+Egypt,EGY,unique_team
+Eritrea,ERI,unique_team
+Estonia,EST,unique_team
+Ethiopia,ETH,unique_team
+FR Yugoslavia,SCG,manual
+Fiji,FIJ,unique_team
+Finland,FIN,unique_team
+Formosa,TPE,manual
+France,FRA,unique_team
+Gabon,GAB,unique_team
+Georgia,GEO,unique_team
+Germany,GER,unique_team
+Ghana,GHA,unique_team
+Great Britain,GBR,unique_team
+Greece,GRE,unique_team
+Grenada,GRN,unique_team
+Guatemala,GUA,unique_team
+Guyana,GUY,unique_team
+Haiti,HAI,unique_team
+Hong Kong,HKG,unique_team
+Hungary,HUN,unique_team
+Iceland,ISL,unique_team
+Independent Olympic Athletes,IOA,manual
+Independent Olympic Participants,IOA,manual
+India,IND,unique_team
+Indonesia,INA,unique_team
+Iran,IRI,unique_team
+Iraq,IRQ,unique_team
+Ireland,IRL,manual
+Israel,ISR,unique_team
+Italy,ITA,unique_team
+Ivory Coast,CIV,unique_team
+Jamaica,JAM,unique_team
+Japan,JPN,unique_team
+Jordan,JOR,unique_team
+Kazakhstan,KAZ,unique_team
+Kenya,KEN,unique_team
+Kosovo,KOS,unique_team
+Kuwait,KUW,unique_team
+Kyrgyzstan,KGZ,unique_team
+Latvia,LAT,unique_team
+Lebanon,LBN,manual
+Lithuania,LTU,unique_team
+Luxembourg,LUX,unique_team
+Macedonia,MKD,unique_team
+Malaysia,MAS,unique_team
+Mauritius,MRI,unique_team
+Mexico,MEX,unique_team
+Mixed team,MIX,manual
+Moldova,MDA,unique_team
+Mongolia,MGL,unique_team
+Montenegro,MNE,unique_team
+Morocco,MAR,unique_team
+Mozambique,MOZ,unique_team
+Namibia,NAM,unique_team
+Netherlands,NED,unique_team
+Netherlands Antilles,AHO,unique_team
+New Zealand,NZL,unique_team
+Niger,NIG,unique_team
+Nigeria,NGR,unique_team
+North Korea,PRK,unique_team
+North Macedonia,MKD,unique_team
+Norway,NOR,unique_team
+Pakistan,PAK,unique_team
+Panama,PAN,unique_team
+Paraguay,PAR,unique_team
+Peru,PER,unique_team
+Philippines,PHI,unique_team
+Poland,POL,unique_team
+Portugal,POR,unique_team
+Puerto Rico,PUR,unique_team
+Qatar,QAT,unique_team
+ROC,ROC,manual
+Refugee Olympic Team,EOR,unique_team
+Romania,ROU,unique_team
+Russia,RUS,manual
+Russian Empire,RUS,manual
+Saint Lucia,LCA,unique_team
+Samoa,SAM,unique_team
+San Marino,SMR,unique_team
+Saudi Arabia,KSA,unique_team
+Senegal,SEN,unique_team
+Serbia,SRB,unique_team
+Serbia and Montenegro,SCG,unique_team
+Singapore,SGP,unique_team
+Slovakia,SVK,unique_team
+Slovenia,SLO,unique_team
+South Africa,RSA,unique_team
+South Korea,KOR,unique_team
+Soviet Union,URS,unique_team
+Spain,ESP,unique_team
+Sri Lanka,SRI,unique_team
+Sudan,SUD,unique_team
+Suriname,SUR,unique_team
+Sweden,SWE,unique_team
+Switzerland,SUI,unique_team
+Syria,SYR,unique_team
+Taiwan,TPE,manual
+Tajikistan,TJK,unique_team
+Tanzania,TAN,unique_team
+Thailand,THA,unique_team
+Togo,TOG,unique_team
+Tonga,TGA,unique_team
+Trinidad and Tobago,TTO,unique_team
+Tunisia,TUN,unique_team
+Turkey,TUR,unique_team
+Turkmenistan,TKM,unique_team
+Uganda,UGA,unique_team
+Ukraine,UKR,unique_team
+Unified Team,EUN,unique_team
+United Arab Emirates,UAE,unique_team
+United States,USA,unique_team
+United Team of Germany,GER,manual
+Uruguay,URU,unique_team
+Uzbekistan,UZB,unique_team
+Venezuela,VEN,unique_team
+Vietnam,VIE,unique_team
+Virgin Islands,ISV,unique_team
+West Germany,FRG,unique_team
+Yugoslavia,YUG,unique_team
+Zambia,ZAM,unique_team
+Zimbabwe,ZIM,unique_team

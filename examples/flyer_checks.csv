@@ -1,0 +1,13 @@
+id,pages,check,percent
+2023E-2314817,"1,13,24",Relative projected change from 0.1678,-47.25864
+2023E-2314817,"1,13,24",Relative projected change from 0.1778,-50.22497
+2023E-2312411,"22,23",Mean crime change using first 2,2.1394
+2023E-2312411,"22,23",Mean crime change using first 3,1.84632
+2023E-2312411,"22,23",Mean accidents change using first 2,-2.13486
+2023E-2312411,"22,23",Mean accidents change using first 3,-1.84685
+2023E-2314354,"19,20",green reduction at low remaining score,6.7948
+2023E-2314354,"19,20",green reduction at high remaining score,2.99036
+2023E-2314354,"19,20",energy reduction at low remaining score,11.65077
+2023E-2314354,"19,20",energy reduction at high remaining score,4.80081
+2023E-2314354,"19,20",planning reduction at low remaining score,8.25191
+2023E-2314354,"19,20",planning reduction at high remaining score,2.48002

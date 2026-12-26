@@ -1,0 +1,11 @@
+source	pages	speaker	role	scope	polarity	theme	paraphrase	linked_paper
+judge/2022A	3–4	Sofya Zaytseva	judge	2022A	positive	mechanism	Interpret each curve in terms of the rider's strengths. A short comparison of candidate models, an implausible limiting case and a data-based fit can motivate the choice.	-
+judge/2022A	4–6	Sofya Zaytseva	judge	2022A	positive	warrant	Explain the forces with a diagram, account for turns, justify the course segmentation and state the optimization target and restrictions explicitly.	-
+judge/2022A	6–7	Sofya Zaytseva	judge	2022A	positive	validation	Interpret results on each course. Several ways of perturbing power were acceptable with a rationale. Explain where weather enters and where departures matter.	-
+judge/2022A	7	Sofya Zaytseva	judge	2022A	positive	scope	Teams fared well when the extension to racing in formation changed the treatment of wind resistance.	-
+judge/2022A	7–8	Sofya Zaytseva	judge	2022A	positive	summary	A technical overview should explain decisions, results and their importance. The race guide should translate a result into plain, usable advice.	-
+judge/2022A	8	Sofya Zaytseva	judge	2022A	negative	visuals	A graphic in the race guide needs an informational function beyond decoration.	-
+judge/2022A	8–9	Sofya Zaytseva	judge	2022A	negative	scope	Complexity can consume the time needed to analyze and explain the model or address remaining tasks. Define terms, parameter sources and estimation procedures.	-
+judge/2022A	9	Sofya Zaytseva	judge	2022A	negative	visuals	Avoid clusters of unreadable plots and figures without interpretations. Include scales, labels and units. Race times should use the sport's customary format.	-
+judge/2022A	10	Sofya Zaytseva	judge	2022A	negative	communication	Protect figure size under the page limit. Code can often give way to a short algorithm description or diagram. Cite borrowed data, images and parameter values where used.	-
+judge/2022A	10–11	Sofya Zaytseva	judge	2022A	positive	organization	Write the results before the summary and conclusion. The best papers explained assumptions and derivations, answered each part and communicated to both audiences.	-

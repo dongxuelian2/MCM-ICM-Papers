@@ -1,0 +1,41 @@
+id,case,quantity,value
+2022F-2204803,IM1,printed impact,2.332
+2022F-2204803,IM1,printed B sum,1.0
+2022F-2204803,IM1,impact from printed B,2.122
+2022F-2204803,IM1,impact from A and R,2.291488
+2022F-2204803,IM1,largest component discrepancy,0.043824
+2022F-2204803,IM2,printed impact,2.312
+2022F-2204803,IM2,printed B sum,1.071
+2022F-2204803,IM2,impact from printed B,2.314
+2022F-2204803,IM2,impact from A and R,2.117164
+2022F-2204803,IM2,largest component discrepancy,0.109359
+2022F-2204803,IM3,printed impact,2.003
+2022F-2204803,IM3,printed B sum,1.0
+2022F-2204803,IM3,impact from printed B,2.006
+2022F-2204803,IM3,impact from A and R,1.908284
+2022F-2204803,IM3,largest component discrepancy,0.031673
+2022F-2204803,IM4,printed impact,1.708
+2022F-2204803,IM4,printed B sum,0.999
+2022F-2204803,IM4,impact from printed B,1.709
+2022F-2204803,IM4,impact from A and R,1.708408
+2022F-2204803,IM4,largest component discrepancy,0.00047
+2022F-2204803,reported,public signed gap,0.02
+2022F-2204803,reported,private signed gap,0.295
+2022F-2204803,reported,private minus public absolute gap,0.275
+2022F-2204803,B,public signed gap,-0.192
+2022F-2204803,B,private signed gap,0.297
+2022F-2204803,B,private minus public absolute gap,0.105
+2022F-2204803,A and R,public signed gap,0.174324
+2022F-2204803,A and R,private signed gap,0.199876
+2022F-2204803,A and R,private minus public absolute gap,0.025552
+2022F-2204803,move 0.000000000 from 4 to 8,private minus public absolute gap,0.025552
+2022F-2204803,move 0.003757647 from 4 to 8,private minus public absolute gap,0.0
+2022F-2204803,move 0.004000000 from 4 to 8,private minus public absolute gap,-0.001648
+2022F-2220722,a=0.7165,printed GE,0.7265
+2022F-2220722,a=0.7165,power at x=0.5,0.6085721
+2022F-2220722,a=0.7165,signed area,-0.0825808
+2022F-2220722,a=0.7165,GE by p.11 formula,1.0412904
+2022F-2220722,a=0.8941,printed GE,0.8531
+2022F-2220722,a=0.8941,power at x=0.5,0.5380828
+2022F-2220722,a=0.8941,signed area,-0.0279552
+2022F-2220722,a=0.8941,GE by p.11 formula,1.0139776

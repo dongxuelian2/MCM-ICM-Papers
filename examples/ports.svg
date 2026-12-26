@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 378" width="1000" height="378" role="img" aria-labelledby="title desc">
+<title id="title">Refrigeration and modeled herring revenue</title>
+<desc id="desc">Dumfries ranks first in relative gain and last in additional dollars. Aberdeenshire leads in added revenue.</desc>
+<rect width="100%" height="100%" fill="#f6f8f9"/>
+<g font-family="Arial, sans-serif" fill="#132d46">
+<text x="25" y="40" font-size="26" font-weight="700" text-anchor="start">A 1,701% gain can still be the smallest in dollars</text>
+<text x="25" y="68" font-size="17" font-weight="400" text-anchor="start">Four Scottish ports in the same simulated change from icing to on-board refrigeration</text>
+<text x="25" y="110" font-size="16" font-weight="700" text-anchor="start">Location</text>
+<text x="223" y="110" font-size="16" font-weight="700" text-anchor="end">Base ($m)</text>
+<text x="260" y="110" font-size="16" font-weight="700" text-anchor="start">Gain over base (%)</text>
+<text x="650" y="110" font-size="16" font-weight="700" text-anchor="start">Added revenue ($m)</text>
+<text x="25" y="151" font-size="17" font-weight="400" text-anchor="start">Shetland</text>
+<text x="223" y="151" font-size="17" font-weight="400" text-anchor="end">42.180</text>
+<rect x="260" y="136" width="245" height="18" fill="#dfe7ea"/>
+<rect x="260" y="136" width="5.84" height="18" fill="#9b4610"/>
+<text x="272.84329065908014" y="151" font-size="17" font-weight="700" text-anchor="start">42.9%</text>
+<rect x="650" y="136" width="245" height="18" fill="#dfe7ea"/>
+<rect x="650" y="136" width="147.88" height="18" fill="#08776f"/>
+<text x="804.8820000000001" y="151" font-size="17" font-weight="700" text-anchor="start">18.11</text>
+<text x="25" y="202" font-size="17" font-weight="400" text-anchor="start">Aberdeenshire</text>
+<text x="223" y="202" font-size="17" font-weight="400" text-anchor="end">23.134</text>
+<rect x="260" y="187" width="245" height="18" fill="#dfe7ea"/>
+<rect x="260" y="187" width="16.88" height="18" fill="#9b4610"/>
+<text x="283.8776836402409" y="202" font-size="17" font-weight="700" text-anchor="start">124.0%</text>
+<rect x="650" y="187" width="245" height="18" fill="#dfe7ea"/>
+<rect x="650" y="187" width="234.27" height="18" fill="#08776f"/>
+<text x="891.269" y="202" font-size="17" font-weight="700" text-anchor="start">28.69</text>
+<text x="25" y="253" font-size="17" font-weight="400" text-anchor="start">Hebrides</text>
+<text x="223" y="253" font-size="17" font-weight="400" text-anchor="end">2.657</text>
+<rect x="260" y="238" width="245" height="18" fill="#dfe7ea"/>
+<rect x="260" y="238" width="100.15" height="18" fill="#9b4610"/>
+<text x="367.15462300840545" y="253" font-size="17" font-weight="700" text-anchor="start">735.8%</text>
+<rect x="650" y="238" width="245" height="18" fill="#dfe7ea"/>
+<rect x="650" y="238" width="159.67" height="18" fill="#08776f"/>
+<text x="816.6665" y="253" font-size="17" font-weight="700" text-anchor="start">19.55</text>
+<text x="25" y="304" font-size="17" font-weight="400" text-anchor="start">Dumfries</text>
+<text x="223" y="304" font-size="17" font-weight="400" text-anchor="end">0.494</text>
+<rect x="260" y="289" width="245" height="18" fill="#dfe7ea"/>
+<rect x="260" y="289" width="231.49" height="18" fill="#9b4610"/>
+<text x="498.49353463787673" y="304" font-size="17" font-weight="700" text-anchor="start">1,700.8%</text>
+<rect x="650" y="289" width="245" height="18" fill="#dfe7ea"/>
+<rect x="650" y="289" width="68.61" height="18" fill="#08776f"/>
+<text x="725.6146836666667" y="304" font-size="17" font-weight="700" text-anchor="start">8.40</text>
+<text x="25" y="348" font-size="16" font-weight="400" text-anchor="start">Source  2020A-2017785, Table 3. Each scale starts at zero. Revenue precedes upgrade costs.</text>
+</g></svg>
